@@ -1,4 +1,4 @@
-/* empty css                   */import{_ as e,v as t,y as n}from"./index-DVtXsQ_Z.js";var r=[`A`,`B`,`C`,`D`,`E`,`F`,`G`,`H`];function i(e,t,n){let r=n?t*40:40,i=n?40:t*40,a=t*40,o=``;return o=e===`carrier`?`
+/* empty css                   */import{_ as e,v as t,y as n}from"./index-uAlw3psH.js";var r=[`A`,`B`,`C`,`D`,`E`,`F`,`G`,`H`];function i(e,t,n){let r=n?t*40:40,i=n?40:t*40,a=t*40,o=``;return o=e===`carrier`?`
       <path d="M8 9 L${a-18} 6 L${a-4} 14 L${a-4} 26 L${a-18} 34 L8 31 Q4 20 8 9 Z" fill="#637382" stroke="#1e2b36" stroke-width="2.4" stroke-linejoin="round"/>
       <line x1="16" y1="19" x2="${a-16}" y2="19" stroke="#f7f3e3" stroke-width="2" stroke-dasharray="7 5"/>
       <rect x="${a*.56}" y="25" width="24" height="7.5" rx="2.5" fill="#41515e" stroke="#1e2b36" stroke-width="1.6"/>

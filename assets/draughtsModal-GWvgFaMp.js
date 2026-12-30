@@ -1,4 +1,4 @@
-/* empty css                   */import{a as e,i as t,r as n}from"./index-DVtXsQ_Z.js";function r(e){let t=e.color===`w`,n=t?`#fffdf6`:`#3e322c`,r=t?`#e3d8c3`:`#261e1a`,i=t?`#cbbba0`:`#5e4f47`,a=`#241b16`;return`<svg viewBox="0 0 45 45" aria-hidden="true">
+/* empty css                   */import{a as e,i as t,r as n}from"./index-uAlw3psH.js";function r(e){let t=e.color===`w`,n=t?`#fffdf6`:`#3e322c`,r=t?`#e3d8c3`:`#261e1a`,i=t?`#cbbba0`:`#5e4f47`,a=`#241b16`;return`<svg viewBox="0 0 45 45" aria-hidden="true">
     <ellipse cx="22.5" cy="25" rx="17" ry="15" fill="${r}" stroke="${a}" stroke-width="2.2"/>
     <ellipse cx="22.5" cy="22" rx="17" ry="15" fill="${n}" stroke="${a}" stroke-width="2.2"/>
     <ellipse cx="22.5" cy="22" rx="11.5" ry="9.8" fill="none" stroke="${i}" stroke-width="1.8"/>
