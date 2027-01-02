@@ -1,4 +1,4 @@
-/* empty css                   */import{a as e}from"./main-BEe8bqSK.js";var t={all:`🎲 Alle woorden`,easy:`🌱 Makkelijk (3–5)`,medium:`🌿 Normaal (6–8)`,hard:`🌳 Moeilijk (9+)`},n=class{cb;root;catEl;streakEl;hintBtn;menuEl;customEl;customInput;svgWrap;wordEl;resultEl;resultText;keysEl;onKeyDown;lastData=null;constructor(e,n){this.cb=n,this.root=document.createElement(`div`),this.root.className=`hm-overlay`,this.root.hidden=!0,this.root.innerHTML=`
+/* empty css                   */import{a as e}from"./main-Dd2_0S6F.js";var t={all:`🎲 Alle woorden`,easy:`🌱 Makkelijk (3–5)`,medium:`🌿 Normaal (6–8)`,hard:`🌳 Moeilijk (9+)`},n=class{cb;root;catEl;streakEl;hintBtn;menuEl;customEl;customInput;svgWrap;wordEl;resultEl;resultText;keysEl;onKeyDown;lastData=null;constructor(e,n){this.cb=n,this.root=document.createElement(`div`),this.root.className=`hm-overlay`,this.root.hidden=!0,this.root.innerHTML=`
       <div class="hm-card" role="dialog" aria-label="Galgje">
         <div class="chess-bar">
           <div class="chess-status" data-el="cat"></div>

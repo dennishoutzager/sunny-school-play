@@ -1,0 +1,1 @@
+export{i as compileWorld}from"./main-Dd2_0S6F.js";

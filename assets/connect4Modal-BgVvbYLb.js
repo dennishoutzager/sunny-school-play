@@ -1,4 +1,4 @@
-/* empty css                   */import{l,u as t}from"./main-BEe8bqSK.js";var n=class{cb;root;statusEl;gridEl;menuEl;undoBtn;rematchBtn;hoverCol=null;lastData=null;constructor(l,t){this.cb=t,this.root=document.createElement(`div`),this.root.className=`c4-overlay`,this.root.hidden=!0,this.root.innerHTML=`
+/* empty css                   */import{l,u as t}from"./main-Dd2_0S6F.js";var n=class{cb;root;statusEl;gridEl;menuEl;undoBtn;rematchBtn;hoverCol=null;lastData=null;constructor(l,t){this.cb=t,this.root=document.createElement(`div`),this.root.className=`c4-overlay`,this.root.hidden=!0,this.root.innerHTML=`
       <div class="chess-card" role="dialog" aria-label="Vier op een Rij">
         <div class="chess-bar">
           <div class="chess-status"></div>
