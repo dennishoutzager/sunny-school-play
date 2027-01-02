@@ -1,0 +1,1 @@
+export{i as compileWorld}from"./main-BEe8bqSK.js";

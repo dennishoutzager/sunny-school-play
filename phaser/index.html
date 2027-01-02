@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏫</text></svg>" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#2b2420" />
+    <meta name="apple-mobile-web-app-title" content="Sunny School" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+    <title>Sunny School</title>
+    <script type="module" crossorigin src="./assets/index-BLcgvmpX.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/phaser-eL7LpAS9.js">
+    <link rel="modulepreload" crossorigin href="./assets/wardrobe-D8jrVCTo.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CWNWGDHy.css">
+  </head>
+  <body>
+    <div id="game-container"></div>
+    <div id="ui-root"></div>
+    <!-- Shown until the game puts something on screen. -->
+    <div id="splash" aria-hidden="true">🏫</div>
+    <style>#splash{pointer-events:none;z-index:5;background:#2b2420;place-items:center;font-size:72px;animation:.9s ease-in-out infinite alternate splash;display:grid;position:fixed;inset:0}@keyframes splash{to{font-size:84px}}#ui-root:not(:empty)~#splash{display:none}</style>
+  </body>
+</html>

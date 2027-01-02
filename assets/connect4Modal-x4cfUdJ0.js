@@ -1,0 +1,18 @@
+/* empty css                   */import{l,u as t}from"./main-BEe8bqSK.js";var n=class{cb;root;statusEl;gridEl;menuEl;undoBtn;rematchBtn;hoverCol=null;lastData=null;constructor(l,t){this.cb=t,this.root=document.createElement(`div`),this.root.className=`c4-overlay`,this.root.hidden=!0,this.root.innerHTML=`
+      <div class="chess-card" role="dialog" aria-label="Vier op een Rij">
+        <div class="chess-bar">
+          <div class="chess-status"></div>
+          <div class="chess-bar-right">
+            <button type="button" class="chess-icon-btn" data-act="menu" aria-label="Menu" title="Menu">☰</button>
+            <button type="button" class="chess-icon-btn" data-act="close" aria-label="Sluiten" title="Sluiten">✖</button>
+          </div>
+          <div class="chess-menu" hidden>
+            <button type="button" class="chess-menu-item" data-act="undo">↩️ Zet terug</button>
+            <button type="button" class="chess-menu-item chess-menu-item--primary" data-act="rematch">🔁 Opnieuw</button>
+          </div>
+        </div>
+        <div class="c4-board-wrap">
+          <div class="c4-grid"></div>
+        </div>
+      </div>
+    `,l.appendChild(this.root),this.statusEl=this.root.querySelector(`.chess-status`),this.gridEl=this.root.querySelector(`.c4-grid`),this.menuEl=this.root.querySelector(`.chess-menu`),this.undoBtn=this.root.querySelector(`[data-act="undo"]`),this.rematchBtn=this.root.querySelector(`[data-act="rematch"]`),this.root.addEventListener(`click`,l=>{let t=l.target,n=t.closest(`[data-act]`);if(!n){t.closest(`.chess-menu`)||(this.menuEl.hidden=!0);return}let r=n.dataset.act;r===`menu`?this.menuEl.hidden=!this.menuEl.hidden:(this.menuEl.hidden=!0,r===`undo`?this.cb.onUndo():r===`rematch`?this.cb.onRematch():r===`close`&&this.cb.onClose())})}get isOpen(){return!this.root.hidden}open(l){this.hoverCol=null,this.menuEl.hidden=!0,this.root.hidden=!1,this.render(l)}close(){this.root.hidden=!0,this.menuEl.hidden=!0,this.hoverCol=null}render(n){this.lastData=n;let r=function(l){if(l.waitingForPeer)return{text:`⏳ Wachten op tegenstander…`,cls:``};let{status:t,turn:n}=l.state;return t.kind===`won`?{text:`🏆 ${t.winner===`r`?l.redName:l.yellowName} wint!`,cls:`chess-banner--win`}:t.kind===`draw`?{text:`🤝 Gelijkspel!`,cls:`chess-banner--draw`}:{text:`${n===`r`?`🔴`:`🟡`} ${n===`r`?l.redName:l.yellowName} is aan zet`,cls:``}}(n);this.statusEl.textContent=r.text,this.statusEl.className=`chess-status ${r.cls}`.trim();let i=n.state.status.kind===`playing`&&!n.waitingForPeer;this.undoBtn.hidden=n.mode===`online`,this.undoBtn.disabled=!n.canUndo||!i,this.rematchBtn.disabled=n.waitingForPeer;let a=i&&(n.mode===`local`||n.myColor===n.state.turn),o=a&&this.hoverCol!==null?t(n.state.board,this.hoverCol):-1,s=new Set;if(n.state.status.kind===`won`)for(let[t,r]of n.state.status.line)s.add(l(t,r));this.gridEl.innerHTML=``;for(let t=0;t<6;t++)for(let r=0;r<7;r++){let i=l(t,r),c=n.state.board[i],e=document.createElement(`button`);if(e.type=`button`,e.className=`c4-cell`,t===o&&r===this.hoverCol&&e.classList.add(n.state.turn===`r`?`c4-cell--preview-r`:`c4-cell--preview-y`),e.dataset.col=String(r),e.setAttribute(`aria-label`,`Kolom ${r+1}`),c){let l=document.createElement(`span`);l.className=`c4-disc c4-disc--${c}${n.state.lastMove?.row===t&&n.state.lastMove?.col===r?` c4-disc--last`:``}${s.has(i)?` c4-disc--win`:``}`,e.appendChild(l)}e.addEventListener(`mouseenter`,()=>{this.hoverCol!==r&&a&&(this.hoverCol=r,this.lastData&&this.render(this.lastData))}),e.addEventListener(`click`,()=>{a&&this.cb.onDrop(r)}),this.gridEl.appendChild(e)}}destroy(){this.root.remove()}};export{n as Connect4Modal};

@@ -2,29 +2,24 @@
 <html lang="nl">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏫</text></svg>" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta name="theme-color" content="#2b2420" />
     <meta name="apple-mobile-web-app-title" content="Sunny School" />
+    <meta name="theme-color" content="#2b2420" />
     <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/icon-192.png" />
     <link rel="apple-touch-icon" href="./icons/icon-180.png" />
-    <title>Sunny School</title>
-    <script type="module" crossorigin src="./assets/index-BLcgvmpX.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/phaser-eL7LpAS9.js">
-    <link rel="modulepreload" crossorigin href="./assets/wardrobe-D8jrVCTo.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CWNWGDHy.css">
+    <title>Sunny School</title>
+    <style>html,body{touch-action:none;background:#2b2420;height:100%;margin:0;overflow:hidden}canvas{display:block}#game-container:after{content:"";pointer-events:none;background:radial-gradient(75% 80%,#2a183400 60%,#28163233 100%);position:fixed;inset:0}#start{z-index:1000;color:#4a2a2a;background:#fdebc2;place-content:center;justify-items:center;gap:10px;font:700 30px Trebuchet MS,sans-serif;transition:opacity .4s;display:grid;position:fixed;inset:0}#start span{font-size:76px;animation:9s linear infinite start-turn}html{background:#fdebc2}body:has(#start.behind){background:#fdebc2}body:has(#start.behind) #game-container{background:#fdebc2}#start.behind{z-index:0;visibility:hidden}body:has(#start.behind) #game-container:after{content:none}body:has(#start.behind) .modal{background:0 0}#start.gone{opacity:0;pointer-events:none}@keyframes start-turn{to{transform:rotate(1turn)}}@media (prefers-reduced-motion:reduce){#start span{animation:none}}</style>
+    <script type="module" crossorigin src="./assets/index-4yTz8Yh3.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CVdVaLKw.css">
   </head>
   <body>
     <div id="game-container"></div>
     <div id="ui-root"></div>
-    <!-- Shown until the game puts something on screen. -->
-    <div id="splash" aria-hidden="true">🏫</div>
-    <style>#splash{pointer-events:none;z-index:5;background:#2b2420;place-items:center;font-size:72px;animation:.9s ease-in-out infinite alternate splash;display:grid;position:fixed;inset:0}@keyframes splash{to{font-size:84px}}#ui-root:not(:empty)~#splash{display:none}</style>
+    <div id="start"><span aria-hidden="true">☀️</span>Sunny School</div>
   </body>
 </html>
